@@ -5,3 +5,7 @@ node_modules/
 *.pyc
 dist/
 build/
+
+*.pkl
+
+*.db
